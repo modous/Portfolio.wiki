@@ -23,6 +23,15 @@ Om de app lokaal te laten draaien gebruik je deze command:
 node index.js
 ```
 
+## Projectboard
+
+Ik ben begonnen met het maken van een projectboard om all mijn taken er in te zetten. Ik heb de Moscow en de DLC aan de taken toegevoegd maar heb ook planning poker toegepast op elke taak. Zo ziet mijn projectboard er uit:
+
+<img width="1203" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/0fd65e8d-4b4c-4b20-bfc3-553dd98bc0f1">
+
+Hierbij nog de link naar mijn projectboard: https://github.com/users/modous/projects/7/views/1?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C87257315%2C87257317%2C87257316%2C87257318%2C%22Labels%22%5D
+
+
 
 ## Code conventies
 
