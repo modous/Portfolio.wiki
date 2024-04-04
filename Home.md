@@ -23,6 +23,23 @@ Om de app lokaal te laten draaien gebruik je deze command:
 node index.js
 ```
 
+
+Omdat ik awesome-graphql-client gebruik was het nodig om een andere versie van node fetch te installeren:
+
+```
+npm install node-fetch@2
+```
+
+Hiermee zorgde ik ervoor dat hij compatible is met de dependecies van awesome-graphql-client.
+
+Ook moest ik ejs installeren:
+
+```
+npm i ejs
+```
+
+Nu kon ik mijn code laten draaien en zag ik "Hello world" in beeld.
+
 ## Projectboard
 
 Ik ben begonnen met het maken van een projectboard om all mijn taken er in te zetten. Ik heb de Moscow en de DLC aan de taken toegevoegd maar heb ook planning poker toegepast op elke taak. Zo ziet mijn projectboard er uit:
