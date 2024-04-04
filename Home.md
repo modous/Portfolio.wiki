@@ -4,7 +4,7 @@ Welcome to the Portfolio wiki!
 # Analyseren
 
 ## Opdracht
-
+>03/04/2024
 Ik moet binnen 4 weken een portfolio website maken met Express, nodeJS en een headless CMS waar ik Hygraph voor heb gekozen. Ik wil voor dit project 1 pagina maken die toegankelijk en responsive is. Ik moet hier mijn skills kunnen zien en links naar projecten waar ik aan gewerkt heb. Ook moet er een about me komen die uitlegt wie ik ben en wat mijn hobby's bijvoorbeeld zijn.
 
 Waarom ik voor Hygraph heb gekozen is omdat ik hier eerder mee heb gewerkt en er veel documentatie online over te vinden is.
@@ -59,8 +59,27 @@ Hierbij nog de link naar mijn projectboard: https://github.com/users/modous/proj
 
 
 # Ontwerpen
+>04/04/2024
+
+Ik heb voor het beginnen met ontwerpen eerst even rond gekeken voor inspiratie. Ik heb daarvoor deze link gebruikt: https://colorlib.com/wp/best-portfolio-websites/
+
+Daarna kreeg ik een idee om de hele achtergrond te vullen met een selfie en op de voorgrond allemaal informatie te plaatsen. Ook wou ik een link er in hebben die doorverwees naar mijn Github, om zo ook mijn werk te kunnen bekijken.
+
+
 
 # Bouwen
+
+## Feature setup project
+>04/04/2024
+
+Ik ben begonnen met het opzetten van mijn project en heb daarvoor allerlei mappen en files aangemaakt. Hierna heb ik een index.js file aangemaakt waar ik express importeer, de url en key van Hygraph koppel, de data uit Hygraph ophaal en de port klaarmaak.
+
+Ik heb een dotenv bestand aangemaakt en daar mijn Hygraph url en key in gestopt die ik zo importeer in mjn index.js:
+
+```js
+require("dotenv").config();
+```
+
 
 # Integreren
 
