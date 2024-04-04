@@ -80,7 +80,82 @@ Ik heb een dotenv bestand aangemaakt en daar mijn Hygraph url en key in gestopt 
 ```js
 require("dotenv").config();
 ```
+Dit is hoe je de express module importeert en een nieuwe express app aanmaakt:
 
+```js
+// Import the express module
+const express = require("express");
+
+// Create a new express app
+const app = express();
+```
+
+Daarna zet ik een nieuwe graphQL client op die zo geconfigureerd is dat hij verbinding maakt met de hygraph URL en ook geef ik de key mee zodat hij toegang heeft tot de URL:
+
+```js
+const { AwesomeGraphQLClient } = require("awesome-graphql-client");
+const fetch = require("node-fetch");
+
+const client = new AwesomeGraphQLClient({
+  endpoint: process.env.HYGRAPH_URL,
+  fetch,
+  headers: {
+    Authorization: `Bearer ${process.env.HYGRAPH_KEY}`,
+  },
+});
+```
+
+Ook stel ik in wat voor template hij moet renderen. Ik kies hier voor EJS, dit zorgt ervoor dat hij mijn .ejs bestanden op de juiste manier leest:
+```js
+// Set ejs as the template engine
+app.set("view engine", "ejs");
+```
+
+Hier maak ik een GET route for mijn index page die dus de query van Hygraph ophaalt. Als de data niet correct wordt opgehaald krijg je een nieuwe pagina met een error message te zien:
+
+```js
+// Create a GET route for the index
+app.get("/", async function (_, res) {
+  try {
+    const query = `
+      {
+        people {
+          age
+          birthdate
+          fullname
+          id
+          title
+          aboutMe {
+            text
+          }
+        }
+      }
+    `;
+
+    const { people } = await client.request(query);
+
+    res.render("index", { people });
+    console.log(people);
+  } catch (error) {
+    console.error("Error fetching data:", error);
+    // Handle the error appropriately, perhaps render an error page
+    res.status(500).send("Error fetching data");
+  }
+});
+```
+
+En als laatst stel ik de poort nummer in(in dit geval 8000) en start ik de Express app waarbij ik de poort aanroep:
+
+```js
+// Set the port number for express to listen on
+app.set("port", process.env.PORT || 8000);
+
+// Start express, using the port number previously set
+app.listen(app.get("port"), function () {
+  // Log a message in the console and provide the port number
+  console.log(`Application started on http://localhost:${app.get("port")}`);
+});
+```
 
 # Integreren
 
