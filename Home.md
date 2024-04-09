@@ -66,6 +66,9 @@ Ik heb voor het beginnen met ontwerpen eerst even rond gekeken voor inspiratie. 
 
 Daarna kreeg ik een idee om de hele achtergrond te vullen met een selfie en op de voorgrond allemaal informatie te plaatsen. Ook wou ik een link er in hebben die doorverwees naar mijn Github, om zo ook mijn werk te kunnen bekijken.
 
+Dit is de eerste versie van mijn figma schets:
+
+<img width="588" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/85298599-733f-46af-a235-a0541a59c4c6">
 
 
 # Bouwen
