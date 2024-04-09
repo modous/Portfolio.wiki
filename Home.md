@@ -68,7 +68,8 @@ Daarna kreeg ik een idee om de hele achtergrond te vullen met een selfie en op d
 
 Dit is de eerste versie van mijn figma schets:
 
-<img width="588" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/85298599-733f-46af-a235-a0541a59c4c6">
+<img width="861" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e1097513-bc1b-4b98-9884-eb329b5cda5d">
+
 
 
 # Bouwen
