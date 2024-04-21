@@ -179,3 +179,22 @@ app.listen(app.get("port"), function () {
 # Integreren
 
 # Testen
+
+## Lighthouse 
+
+Ik heb eerst een lighthouse test gedaan toen ik klaar was met het bouwen van mijn website, dit is wat er uit kwam:
+
+<img width="444" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/99041874-008f-47f5-ae4f-04ded8fe1bd5">
+
+Ik scoor 100% op performance:
+
+<img width="766" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/b0bfb313-2c30-4eff-bc2d-634f12086e26">
+
+Dit zijn alle metrics:
+
+<img width="791" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/9d2f5f46-2bd6-4126-86b0-dea5648611e3">
+
+
+Voor accessibility scoor ik 91:
+
+
