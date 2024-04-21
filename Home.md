@@ -70,6 +70,21 @@ Dit is de eerste versie van mijn figma schets:
 
 <img width="861" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e1097513-bc1b-4b98-9884-eb329b5cda5d">
 
+Ik heb daarna nog een figma schets gemaakt met alle details en wat extra aanpassingen. Ik heb hier gelijk een breakdown van gemaakt:
+
+<img width="556" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/73240846-9564-4980-ae50-07c99bcba441">
+
+Ook leek het me een goed idee om een 2e pagina te maken met een display aan al mijn gerichte werk. Ik heb dit in stukjes gedesigned. Zo zie je hier mijn header:
+
+<img width="544" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/1c59abce-faea-42af-a947-7bb375ab3bd4">
+
+En hier een voorbeeld van hoe ik wil dat mijn 2e pagina er uit ziet:
+
+<img width="601" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/96c4b9b0-db28-49f3-9412-76f56300c5a8">
+
+Hier alles op 1 plaatje:
+
+<img width="611" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/f7a9b2ea-1407-4e5d-9fde-b9c6944b00b1">
 
 
 # Bouwen
