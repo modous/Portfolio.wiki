@@ -196,6 +196,7 @@ Dit zijn alle metrics:
 
 
 Voor accessibility scoor ik 91:
+
 <img width="824" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/11038398-b60a-41d8-825a-3868c29c81f8">
 
 
