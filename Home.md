@@ -182,6 +182,37 @@ Voor het live zetten van de website heb ik gekozen voor Vercel. Alleen liep ik w
 
 Nadat ik alles gemerged had met de main heb ik op Vercel het project geïmporteerd:
 
+<img width="626" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/2681d0b0-625b-4ba6-9719-b188ebb31f0d">
+
+het portfolio project gekozen:
+
+<img width="1296" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/0ef263b3-d225-4a8e-8ba4-d96a21a759c0">
+
+
+Hierna de HYGRAPH_URL en HYGRAPH_KEY toegevoegd:
+
+<img width="929" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/1dfac6cc-6811-4fa2-ad79-1cbf37985353">
+
+Hierna kon ik de omgeving opstarten alleen kreeg ik een 404 error die ik niet lokaal kreeg. Ik heb toen op internet opgezocht wat het probleem zou kunnen zijn. Ik heb toen deze link gevonden: https://stackoverflow.com/questions/72584745/having-problem-deploying-express-server-on-vercel-404-page-not-found
+
+Hier wordt verteld dat ik mijn index.js file in een api folder moet hebben en ik daarom die error kreeg. Dit heb ik toen gedaan maar heb daarnaast ook voor de zekerheid een vercel.json bestand aangemaakt en daar deze guide gevolgd: https://vercel.com/guides/using-express-with-vercel
+
+Zo ziet mijn vercel.json bestand er uit, je ziet hier dat mijn destination "api/" is: 
+
+<img width="1149" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/847c2676-e1fe-473e-8b73-d69547cb1a05">
+
+Ook moest ik de routes veranderen in mijn codes en heb zo de package.json aangepast en api/ toegevoegd voor de correcte path:
+
+<img width="459" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/ba046295-369b-4820-8656-81e812a21910">
+
+In mijn index.js file moest ik ook weer correct pathe naar mijn css files:
+
+<img width="918" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/8242ed8d-3d17-4e3f-a0ff-18aea1486871">
+
+
+
+
+
 # Testen
 
 ## Lighthouse 
