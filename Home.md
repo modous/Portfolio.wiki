@@ -209,6 +209,7 @@ In mijn index.js file moest ik ook weer correct pathe naar mijn css files:
 
 <img width="918" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/8242ed8d-3d17-4e3f-a0ff-18aea1486871">
 
+Nadat dit allemaal was gebeurd kon ik de website succesvol live zetten, hier een link naar mijn website: https://portfolio-five-eosin-78.vercel.app/
 
 
 
