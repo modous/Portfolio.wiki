@@ -177,6 +177,7 @@ app.listen(app.get("port"), function () {
 ```
 
 # Integreren
+>23-04-2024
 
 Voor het live zetten van de website heb ik gekozen voor Vercel. Alleen liep ik wel tegen een paar problemen aan voor hij uiteindelijk live kon. 
 
@@ -217,6 +218,7 @@ Nadat dit allemaal was gebeurd kon ik de website succesvol live zetten, hier een
 # Testen
 
 ## Lighthouse 
+>21-04-2024
 
 Ik heb eerst een lighthouse test gedaan toen ik klaar was met het bouwen van mijn website, dit is wat er uit kwam:
 
