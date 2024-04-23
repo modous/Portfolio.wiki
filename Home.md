@@ -178,6 +178,10 @@ app.listen(app.get("port"), function () {
 
 # Integreren
 
+Voor het live zetten van de website heb ik gekozen voor Vercel. Alleen liep ik wel tegen een paar problemen aan voor hij uiteindelijk live kon. 
+
+Nadat ik alles gemerged had met de main heb ik op Vercel het project geïmporteerd:
+
 # Testen
 
 ## Lighthouse 
