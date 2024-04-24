@@ -86,6 +86,15 @@ Hier alles op 1 plaatje:
 
 <img width="611" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/f7a9b2ea-1407-4e5d-9fde-b9c6944b00b1">
 
+Ik ben na het krijgen van de feedback die ik kreeg nog een keer gaan schetsen om te kijken hoe het er uit zou zien:
+
+<img width="258" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/ffef2cc6-66f2-4bca-a0a1-737a9860de6e">
+
+Hierna ben ik de aanpassingen gaan toepassen.
+
+
+
+
 
 # Bouwen
 
@@ -175,6 +184,9 @@ app.listen(app.get("port"), function () {
   console.log(`Application started on http://localhost:${app.get("port")}`);
 });
 ```
+
+
+
 
 # Integreren
 >23-04-2024
@@ -285,6 +297,22 @@ Dit is wat je ziet op een breedte boven de 600px:
 De padding wordt aangepast en ook worden de links onder de naam weergeven wanneer de schermbreedte onder de 600px is:
 
 <img width="589" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/eda9e9c9-5b3b-4d2b-8261-381aebb92127">
+
+## Pagespeed insight
+
+This is the result of the pagespeed insight test: 
+
+<img width="1440" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/8a807159-7361-4db5-9561-8de55f95e2b0">
+
+The biggest issue is the size of my images:
+
+<img width="1072" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/5ee6791a-3c1f-422e-9554-d58b31c36edf">
+
+
+I also didnt have alt tags for my links:
+
+<img width="1036" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e20c023a-6766-4d0d-a306-3fdb7342c124">
+
 
 
 
