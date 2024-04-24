@@ -296,7 +296,7 @@ Dit is wat je ziet op een breedte boven de 600px:
 
 De padding wordt aangepast en ook worden de links onder de naam weergeven wanneer de schermbreedte onder de 600px is:
 
-<img width="589" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/eda9e9c9-5b3b-4d2b-8261-381aebb92127">
+<img width="438" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e10f0f35-f06b-4173-9dee-fac454c86419">
 
 ## Pagespeed insight
 
