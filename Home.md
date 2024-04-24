@@ -251,10 +251,43 @@ Ik ben door mijn website gaan tabben en kon gemakkelijk overal bijkomen. Zo ziet
 
 Mijn website ziet er op elke browser hetzelfde uit dankzij mijn reset.css file van JoshW Comeau: https://www.joshwcomeau.com/css/custom-css-reset/
 
-Google: 
+Chrome: 
 
 <img width="1440" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e75b043f-0f60-41be-bb4b-8c35cb543f2d">
 
 
 Safari:
+
+<img width="1148" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/c6598a87-8069-481f-932a-6eb4c0202746">
+
+
+## Device
+
+Ook heb ik de website getest op mijn samsung galaxy s22 ultra op verschillende browsers.
+
+Chrome:
+
+<img width="223" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/84900ad4-300a-4426-81ce-c8269f999dcb">
+
+Samsung Browser:
+
+<img width="221" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/af381fea-d5d1-4178-805e-de475be218f8">
+
+
+## Responsive
+
+Verder heb ik getest of alles responsive was. Dit was inderdaad zo het geval.
+
+Dit is wat je ziet op een breedte boven de 600px:
+
+<img width="606" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e85c2c63-9384-44b4-a883-cfe3af69fca3">
+
+De padding wordt aangepast en ook worden de links onder de naam weergeven wanneer de schermbreedte onder de 600px is:
+
+<img width="589" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/eda9e9c9-5b3b-4d2b-8261-381aebb92127">
+
+
+
+
+
 
