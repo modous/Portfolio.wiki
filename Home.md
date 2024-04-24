@@ -233,6 +233,8 @@ Ik ben begonnen met het opzetten van mijn project en heb daarna een PR aangemaak
 
 Hier een voorbeeld van de comments die hij heeft achtergelaten. Ook zie je dat ik een commit heb gemaakt en zijn gevraagde feedback heb toegepast:
 
+<img width="1303" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/d480cae2-c8fe-4c52-a311-a21e5d0a2c77">
+
 
 
 # Testen
