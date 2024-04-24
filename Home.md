@@ -238,3 +238,23 @@ Voor accessibility scoor ik 91:
 <img width="824" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/11038398-b60a-41d8-825a-3868c29c81f8">
 
 
+## Tab
+
+Ik ben door mijn website gaan tabben en kon gemakkelijk overal bijkomen. Zo ziet een hover van een tab er uit:
+
+<img width="351" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/94c01b13-7d28-4730-9263-f9ce6878a983">
+
+<img width="1151" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/eedf6d0c-add4-4a42-9702-4061962b052d">
+
+
+## Browser
+
+Mijn website ziet er op elke browser hetzelfde uit dankzij mijn reset.css file van JoshW Comeau: https://www.joshwcomeau.com/css/custom-css-reset/
+
+Google: 
+
+<img width="1440" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e75b043f-0f60-41be-bb4b-8c35cb543f2d">
+
+
+Safari:
+
