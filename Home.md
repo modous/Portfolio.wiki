@@ -224,6 +224,14 @@ In mijn index.js file moest ik ook weer correct pathe naar mijn css files:
 
 Nadat dit allemaal was gebeurd kon ik de website succesvol live zetten, hier een link naar mijn website: https://portfolio-five-eosin-78.vercel.app/
 
+## Pull request: setup project
+>10-04-2024
+
+Ik ben begonnen met het opzetten van mijn project en heb daarna een PR aangemaakt en hem laten checken door Mokhtar:
+
+<img width="1328" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e3764d01-4ca3-4872-9792-43d054c7da59">
+
+Hier een voorbeeld van de comments die hij heeft achtergelaten. Ook zie je dat ik een commit heb gemaakt en zijn gevraagde feedback heb toegepast:
 
 
 
