@@ -185,6 +185,61 @@ app.listen(app.get("port"), function () {
 });
 ```
 
+## Feature add work page
+>20-04-2024
+
+Ik heb na het maken van een nieuwe design toch gekozen om voor een 2e pagina te gaan waar ik mijn werk kan laten zien. Ik heb hiervoor een work page aangemaakt in mijn views map en heb in de index.js file een nieuwe route moeten maken voor work. Ook moest ik voor deze pagina nog extra data ophalen. In dit geval de images voor elk project wou ik ook vanuit Hygraph halen. Dit is hoe ik de route heb uitgewerkt in de index.js file:
+
+```js
+app.get("/work", async function (_, res) {
+  try {
+    const query = `
+      {
+        people {
+          fullname
+          age
+          birthdate
+          id
+          title
+          aboutMe {
+            text
+          }
+          image {
+            url
+          }
+          project1 {
+            url
+          }
+          project2 {
+            url
+          }
+          project3 {
+            url
+          }
+        }
+      }
+    `;
+
+    const { people } = await client.request(query);
+
+    // Render the 'work' template and pass the 'people' object to the 'head.ejs' partial
+    res.render("work", { people });
+  } catch (error) {
+    console.error("Error fetching data:", error);
+    // Handle the error appropriately, perhaps render an error page
+    res.status(500).send("Error fetching data");
+  }
+});
+```
+
+Ook heb ik een button waarmee ik terug wou gaan naar de homepage. Ik heb hier ook een route voor gemaakt:
+
+```js
+app.get("/goback", function (req, res) {
+  res.redirect("/");
+});
+```
+
 
 
 
