@@ -1,3 +1,11 @@
+# Web department meetings
+>15-04-2024
+
+Elke 2 weken hebben wij op de woensdag een web department meeting waarbij iemand verteld over waar hij mee bezig is of een nieuw interessant code onderwerp. Zo blijven ze altijd up to date met de nieuwste technieken:
+
+
+
+
 # Montaga presenting annual code meeting
 
 link to document: https://moveagency.atlassian.net/wiki/spaces/MOVE/pages/3895033860/28+02+2024
