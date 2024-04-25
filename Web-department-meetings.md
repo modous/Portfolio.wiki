@@ -3,6 +3,9 @@
 
 Elke 2 weken hebben wij op de woensdag een web department meeting waarbij iemand verteld over waar hij mee bezig is of een nieuw interessant code onderwerp. Zo blijven ze altijd up to date met de nieuwste technieken:
 
+<img width="724" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/46bcd1f0-6738-4581-b88a-6951a7f3dcdd">
+
+Ik ben zelf ook aan de beurt geweest en vertelde over mijn project en wat ik heb geleerd. Ook heb ik verteld waarmee ik de aankomende tijd bezig zou zijn. Ik heb hier ook verteld over mijn portfolio en waaruit hij is opgebouwd en met welke technieken ik werk.
 
 
 
