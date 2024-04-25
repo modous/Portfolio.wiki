@@ -291,6 +291,19 @@ Hier een voorbeeld van de comments die hij heeft achtergelaten. Ook zie je dat i
 <img width="1303" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/d480cae2-c8fe-4c52-a311-a21e5d0a2c77">
 
 
+## Pull request implement user feedback in web page
+>21-04-2024
+
+<img width="938" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/f81d4a4b-eed5-48fc-86a3-dfe5f861370c">
+
+Ik heb na het maken van een pull request weer de link gedeeld met studenten van FDND Agency. Ik kreeg feedback van David en ben toen door alles heen gegaan en alle feedback netjes toegepast:
+
+<img width="1011" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/2927aaf6-b59d-4fb7-9b71-84e5cd083668">
+
+
+
+
+
 
 # Testen
 
