@@ -278,7 +278,32 @@ Nadat ik klaar was met het klaarzetten van de data ben ik een for loop gaan schr
     <% }); %>
 ```
 
+Ik schrijf zo veel minder code en het is veel netter op deze manier. Hier zie je hoe mijn code eerst was:
 
+```ejs
+<article class="work-article">
+      <h2 class="work-title">My todo app</h2>
+      <a href="https://github.com/modous/Todo-challenge" target="_blank"
+        ><img class="work" src="<%= people[0].project1.url %>" alt=""
+      /></a>
+    </article>
+
+    <article class="work-article">
+      <h2 class="work-title">My we love web app</h2>
+      <a href="https://github.com/modous/i-love-web-app" target="_blank"
+        ><img class="work" src="<%= people[0].project2.url %>" alt=""
+      /></a>
+    </article>
+
+    <article class="work-article">
+      <h2 class="work-title">My FDND Squad page app</h2>
+      <a
+        href="https://github.com/modous/connect-your-tribe-squad-page"
+        target="_blank"
+        ><img class="work" src="<%= people[0].project3.url %>" alt=""
+      /></a>
+    </article>
+```
 
 
 
