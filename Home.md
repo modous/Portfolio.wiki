@@ -240,6 +240,48 @@ app.get("/goback", function (req, res) {
 });
 ```
 
+## Feature add for loop
+>18/04/2024
+
+Ik heb na het analyseren van mijn code toch even gekeken hoe ik mijn code beter kon maken. Ik merkte dat ik in de HTML mijzelf aan het herhalen was in de work pagina. Ik heb toen gekozen hier een for loop van te maken.
+
+Ik moest hiervoor eerst een nieuwe schema maken op Hygraph. Dit is hoe ik mijn project schema heb opgesteld:
+
+<img width="672" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/e3682c36-8620-4801-a84a-0866d6d0dd11">
+
+Ik heb toen in de content 3 nieuwe entry's gemaakt van mijn projecten:
+
+<img width="1336" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/13cfdba3-bd3e-48eb-9312-eedeab634f96">
+
+In de code heb ik toen 2 nieuwe query's aangemaakt. 
+
+De projectQuery:
+
+<img width="544" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/c2b8890d-bd53-45a0-968d-f14172b75f59">
+
+En de peopleQuery:
+
+<img width="737" alt="image" src="https://github.com/modous/Portfolio/assets/34092733/5ab2a902-582f-4d06-b695-6b331758ce45">
+
+Hierna zorg ik ervoor dat ik beide objecten render in de work pagina omdat mijn header natuurlijk nog uit data van people bestaat.
+
+Nadat ik klaar was met het klaarzetten van de data ben ik een for loop gaan schrijven met de juiste data:
+
+```ejs
+  <% projects.forEach(function(project) { %>
+    <article class="work-article">
+      <h2 class="work-title"><%= project.title %></h2>
+      <a href="<%= project.url %>" target="_blank">
+        <img class="work" src="<%= project.image.url %>" alt="" />
+      </a>
+    </article>
+    <% }); %>
+```
+
+
+
+
+
 
 
 
